@@ -2,8 +2,8 @@
 
 ## 1. RAM doesn't wear out like storage:
  - when we bought the laptop, we started with:
-   - 8gb ram.
-   - now the it is showing 7.2gb used.
+   - 4gb ram.
+   - now the it is showing 3.2gb used.
    - our thought process on thing why did my ram reduce, even though laptop has the physical 8 gb ram card ?
    - so the answer for the above question is: the ram didn't change, the applications which are already there and new ones started using more in the background usage.
    - RAM capacity doesn't normally shrink because you've used the laptop for several years. Software requirements grow.
@@ -17,6 +17,7 @@
 ├── Games
 ├── Chrome
 └── Background apps
+--- Mobile emulator
       ↓
    Enough RAM
 
